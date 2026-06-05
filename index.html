@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <style>
+    body { margin: 0; }
+    #map { width: 100vw; height: 100vh; }
+    #status {
+        position: absolute; top: 10px; left: 10px; z-index: 1;
+        background: white; padding: 6px 12px; border-radius: 6px;
+        font-family: sans-serif; font-size: 13px; box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    }                                        /* 👈 close #status here */
+
+    :root {
+        --wc-grad: #B58645;
+    }
+
+    /* ---------- Legend (collapsed until hover/click) ---------- */
+    .map-legend {
+        background: #fff;
+        border-radius: 10px;
+        font-family: sans-serif;
+        font-size: 13px;
+        box-shadow: 0 2px 10px rgba(26,21,56,0.18);
+        overflow: hidden;
+    }
+    .legend-toggle {
+        display: flex; align-items: center; gap: 7px;
+        padding: 8px 13px;
+        font-weight: 700; color: #fff;
+        background: var(--wc-grad);
+        cursor: pointer; user-select: none;
+        letter-spacing: .3px;
+    }
+    .legend-toggle .legend-icon { font-size: 14px; line-height: 1; }
+    .legend-items { display: none; padding: 11px 13px 6px; }
+    .map-legend:hover .legend-items,
+    .map-legend.open .legend-items { display: block; }
+
+    .legend-item {
+        display: flex; align-items: center; gap: 8px;
+        margin-bottom: 7px; color: #2b2b3a;
+    }
+    .color-box { width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0; }
+
+    .official_fan_zone  { background: #3CAC3B; }
+    .municipal_fan_zone { background: #2A398D; }
+    .bar_restaurant     { background: #E61D25; }
+    .community_event    { background: #b288fd; }
+    .special_event      { background: #474A4A; }
+
+    /* ---------- Popups ---------- */
+    .maplibregl-popup-content {
+        padding: 0;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 6px 20px rgba(26,21,56,0.22);
+        font-family: sans-serif;
+    }
+    .maplibregl-popup-close-button {
+        color: #fff; font-size: 19px; line-height: 1;
+        padding: 2px 7px; right: 2px; top: 1px; opacity: .85;
+    }
+    .maplibregl-popup-close-button:hover { background: transparent; opacity: 1; }
+
+    .popup-header {
+        display: flex; align-items: flex-start; gap: 8px;
+        background: var(--wc-grad);
+        padding: 11px 28px 11px 13px;
+    }
+    .popup-heading { flex: 1; min-width: 0; }
+    .popup-title { color: #fff; font-weight: 700; font-size: 14px; line-height: 1.25; }
+    .popup-cat {
+        margin-top: 3px; color: rgba(255,255,255,0.82);
+        font-size: 10px; font-weight: 600;
+        text-transform: uppercase; letter-spacing: .6px;
+    }
+    .age-badge {
+        flex-shrink: 0; margin-top: 1px;
+        font-size: 10.5px; font-weight: 700; line-height: 1;
+        padding: 4px 9px; border-radius: 999px;
+        color: #fff; white-space: nowrap;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.25);
+    }
+    .age-badge.age-19  { background: #D81B43; }
+    .age-badge.age-all { background: #00A14B; }
+
+    .popup-body { padding: 10px 13px 12px; background: #fff; }
+    .popup-line {
+        display: flex; gap: 6px; align-items: flex-start;
+        font-size: 12px; color: #3a3a48; margin-bottom: 6px; line-height: 1.35;
+    }
+    .popup-line .ic { flex-shrink: 0; }
+    .popup-notes {
+        color: #6a4a00; background: #FFF6D6; border-radius: 6px;
+        padding: 6px 8px; font-size: 12px; line-height: 1.35; margin-bottom: 9px;
+    }
+    .details-link {
+        display: inline-block; margin-top: 2px;
+        background: var(--wc-grad); color: #fff !important;
+        text-decoration: none; font-weight: 600; font-size: 12px;
+        padding: 6px 16px; border-radius: 999px;
+    }
+    .details-link:hover { filter: brightness(1.08); }
+</style>
+</head>
+<body>
+    <div id="map"></div>
+    <script>
+
+        const bounds = [
+            [-123.5, 49.0],  // Southwest — west of Vancouver Island ferry, south of the border
+            [-121.8, 49.4]   // Northeast — just past Abbotsford, north of Burnaby Mountain
+        ];
+
+        const map = new maplibregl.Map({
+        container: 'map',
+        style: 'https://tiles.openfreemap.org/styles/liberty',
+        center: [-123.1207, 49.2827],
+        zoom: 11,
+        // maxBounds: bounds
+        });
+
+        class Legend {
+            onAdd(map) {
+                this._map = map;
+                this._container = document.createElement('div');
+                this._container.className = 'maplibregl-ctrl';
+                this._container.innerHTML = `
+            <div class="map-legend">
+                <div class="legend-toggle"><span class="legend-icon">▦</span> Legend</div>
+                <div class="legend-items">
+                    <div class="legend-item">
+                        <span class="color-box official_fan_zone"></span> Official Fan Zone
+                    </div>
+                    <div class="legend-item">
+                        <span class="color-box municipal_fan_zone"></span> Municipal Fan Zone
+                    </div>
+                    <div class="legend-item">
+                        <span class="color-box bar_restaurant"></span> Bar/Restaurant
+                    </div>
+                    <div class="legend-item">
+                        <span class="color-box community_event"></span> Community Event
+                    </div>
+                    <div class="legend-item">
+                        <span class="color-box special_event"></span> Special Event
+                    </div>
+                </div>
+            </div>
+        `;
+                const root = this._container.querySelector('.map-legend');
+                this._container.querySelector('.legend-toggle')
+                    .addEventListener('click', () => root.classList.toggle('open'));
+                return this._container;
+            }
+
+            onRemove() {
+                this._container.remove();
+                this._map = undefined;
+            }
+        }
+
+        map.addControl(new Legend(), 'bottom-right');
+        map.addControl(new maplibregl.NavigationControl(), 'top-right');
+
+        map.on('load', () => {
+            map.addSource('all-venues', {
+                type: 'geojson',
+                data: { type: 'FeatureCollection', features: [] }
+    });
+
+        map.addLayer({
+            id: 'venue-layer',
+            type: 'circle',
+            source: 'all-venues',
+            paint: {
+            'circle-radius': 6.9,
+            'circle-color': [
+            'match',
+            ['get', 'category'],   
+            'official_fan_zone', '#3CAC3B',     
+            'municipal_fan_zone', '#2A398D', 
+            'bar_brewery', '#E61D25',
+            'community_event', '#b288fd',
+            'special_event', '#474A4A',
+            '#FE30AC'],                
+            'circle-opacity': 0.85,
+            'circle-stroke-width': 1,
+            'circle-stroke-color': '#ffffff'
+            }
+        });
+
+        const catLabels = {
+            official_fan_zone: 'Official Fan Zone',
+            municipal_fan_zone: 'Municipal Fan Zone',
+            bar_brewery: 'Bar / Restaurant',
+            community_event: 'Community Event',
+            special_event: 'Special Event'
+        };
+
+        map.on('click', 'venue-layer', (e) => {
+            const p = e.features[0].properties;
+            const ageClass = p.age === '19+' ? 'age-19' : 'age-all';
+            const cat = catLabels[p.category] || '';
+
+            let body = '';
+            if (p.dates)   body += `<div class="popup-line"><span class="ic"></span><span>${p.dates}</span></div>`;
+            if (p.pricing) body += `<div class="popup-line"><span class="ic"></span><span>${p.pricing}</span></div>`;
+            if (p.notes)   body += `<div class="popup-notes">${p.notes}</div>`;
+            body += `<a class="details-link" href="${p.links}" target="_blank">Details ↗</a>`;
+
+            const html = `
+                <div class="popup-header">
+                    <div class="popup-heading">
+                        <div class="popup-title">${p.name}</div>
+                        ${cat ? `<div class="popup-cat">${cat}</div>` : ''}
+                    </div>
+                    <span class="age-badge ${ageClass}">${p.age}</span>
+                </div>
+                <div class="popup-body">${body}</div>`;
+
+            new maplibregl.Popup({ maxWidth: '290px', offset: 14 })
+            .setLngLat(e.lngLat)
+            .setHTML(html)
+            .addTo(map);
+        });
+        map.on('mouseenter', 'venue-layer', () => map.getCanvas().style.cursor = 'pointer');
+        map.on('mouseleave', 'venue-layer', () => map.getCanvas().style.cursor = '');
+
+        async function refresh() {
+            const res = await fetch('./vancouver_fifa_venues.geojson');
+            const geojson = await res.json();
+            map.getSource('all-venues').setData(geojson);
+        }
+
+        refresh();
+        });
+    </script>
+    </body>
+</html>

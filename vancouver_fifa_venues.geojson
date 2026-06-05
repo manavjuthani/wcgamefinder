@@ -1,0 +1,1344 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0391,
+          49.2839
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "name": "FIFA Fan Festival – PNE/Hastings Park",
+        "address": "2901 E Hastings St, Vancouver",
+        "category": "official_fan_zone",
+        "coverage": "select",
+        "ticketed": false,
+        "vip_option": true,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "pricing": "Free general admission to the festival grounds. The Amphitheatre (giant-screen match viewing + live concerts) requires paid tickets: GA lawn from ~$44.25, reserved seating ~$115–$127.",
+        "notes": "Not every match shown.",
+        "links": "https://www.vancouverfwc26.ca/fifa-fan-festival"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1338,
+          49.272
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "name": "Granville Island Fan Zone",
+        "address": "Granville Island, Vancouver",
+        "category": "official_fan_zone",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "pricing": "Free. ~1,000 seats, first-come. Food trucks, beer garden, free bike valet.",
+        "notes": "Most matches screened (92 of 104).",
+        "links": "https://do604.com/events/2026/6/11/granville-island-world-cup-viewing-zone-tickets"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0703,
+          49.2605
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "name": "Game Days at South Flats",
+        "address": "1155 East 6th Ave, Vancouver",
+        "category": "official_fan_zone",
+        "coverage": "select",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11–13, Jun 18–21",
+        "pricing": "Free, but reserve a free ticket in advance for each match. Seating first-come.",
+        "notes": "",
+        "links": "https://www.lowtideproperties.com/event/game-days/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0811,
+          49.3097
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "name": "Canada Soccer House at The Shipyards",
+        "address": "The Shipyards, North Vancouver",
+        "category": "official_fan_zone",
+        "coverage": "select",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 7 (watch parties to Jul 19)",
+        "pricing": "Free. Pre-registration encouraged; entry first-come, first-served.",
+        "notes": "",
+        "links": "https://www.cnv.org/Parks-Recreation/The-Shipyards/Canada-Soccer-House-at-The-Shipyards"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.236,
+          49.2534
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "name": "Soccer in the Square – Wesbrook Village UBC",
+        "address": "Norman MacKenzie Square, Wesbrook Village, UBC",
+        "category": "official_fan_zone",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "pricing": "Free, all-ages. Picnic seating, no ticket required.",
+        "notes": "",
+        "links": "https://www.liveatubc.ca/event/soccer-in-the-square/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0568,
+          49.272
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "name": "Parallel 49 Brewing",
+        "address": "1950 Triumph St, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "Opens early for 9am matches.",
+        "links": "https://parallel49brewing.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1183,
+          49.2807
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "name": "Shark Club – Canada House by Coca-Cola",
+        "address": "180 W Georgia St, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Daily until Jul 17",
+        "notes": "Reservations recommended.",
+        "links": "https://www.sharkclub.com/canada-house-vancouver/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1079,
+          49.2764
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "name": "Parq Casino Sportsbook Lounge",
+        "address": "39 Smith St, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.parqcasino.com/proline-sportsbook-lounge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1238,
+          49.2854
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "name": "PROLINE House Pop-Up at Butcher & Bullock",
+        "address": "911 W Pender St, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "select",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Jun 12, 13, 18, 21, 24, 26; Jul 2, 7",
+        "notes": "Reservations required.",
+        "links": "https://dailyhive.com/vancouver/proline-house-pop-up-vancouver"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1245,
+          49.2892
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "name": "Vancouver Marriott Pinnacle Downtown",
+        "address": "1128 W Hastings St, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": true,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "Match-day packages available; reservations advised.",
+        "links": "https://www.marriott.com/en-us/hotels/yvrdt-vancouver-marriott-pinnacle-downtown-hotel/overview/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1175,
+          49.284
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "name": "Red Card Sports Bar",
+        "address": "626 W Pender St, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "Nearest bar to BC Place — expect crowds on match days.",
+        "links": "https://www.redcardsportsbar.ca/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1127,
+          49.278
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "name": "Dublin Calling",
+        "address": "310 Cambie St, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.dublincalling.com/vancouver/home"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1197,
+          49.2851
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "name": "Moose's Down Under",
+        "address": "830 W Pender St, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "Book ahead for Jun 13 (Australia match) — expected to sell out.",
+        "links": "https://moosesdownunder.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.069,
+          49.2614
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "name": "East Van Brewing",
+        "address": "East Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.eastvanbrewing.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0725,
+          49.268
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "name": "Strathcona Beer Company",
+        "address": "Commercial Drive area, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://strathconabeer.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0758,
+          49.2635
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "name": "Strange Fellows Brewing",
+        "address": "1345 Clark Dr, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://strangefellowsbrewing.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0712,
+          49.2654
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "name": "Giancarlo's Cafe",
+        "address": "Commercial Drive, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.instagram.com/giancarloscafe/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0699,
+          49.2645
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "name": "Caffè Soccavo",
+        "address": "Commercial Drive, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://soccavoyvr.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0735,
+          49.2668
+        ]
+      },
+      "properties": {
+        "id": 19,
+        "name": "Loula's Taverna",
+        "address": "Commercial Drive, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://loulastaverna.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0745,
+          49.2658
+        ]
+      },
+      "properties": {
+        "id": 20,
+        "name": "Sopra Sotto Pizzeria",
+        "address": "Commercial Drive, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://soprasotto.ca/vancouver"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.092,
+          49.267
+        ]
+      },
+      "properties": {
+        "id": 21,
+        "name": "R&B Brewing",
+        "address": "Mount Pleasant, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.randbbrewing.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1,
+          49.27
+        ]
+      },
+      "properties": {
+        "id": 22,
+        "name": "Brewhall",
+        "address": "Mount Pleasant / Olympic Village, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://brewhall.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0955,
+          49.2685
+        ]
+      },
+      "properties": {
+        "id": 23,
+        "name": "Hero's Welcome",
+        "address": "Mount Pleasant, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.heros-welcome.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.098,
+          49.2693
+        ]
+      },
+      "properties": {
+        "id": 24,
+        "name": "Please Beverage Co.",
+        "address": "Mount Pleasant, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://pleasebevco.ca/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1327,
+          49.281
+        ]
+      },
+      "properties": {
+        "id": 25,
+        "name": "Score on Davie",
+        "address": "Davie St, West End, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://scoreondavie.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1305,
+          49.2795
+        ]
+      },
+      "properties": {
+        "id": 26,
+        "name": "Numbers Cabaret",
+        "address": "Davie St, West End, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.numbers.ca/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.142,
+          49.2856
+        ]
+      },
+      "properties": {
+        "id": 27,
+        "name": "The Park Pub",
+        "address": "West End, Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.parkpub.ca/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.074,
+          49.266
+        ]
+      },
+      "properties": {
+        "id": 28,
+        "name": "It's Okay",
+        "address": "East Vancouver",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.itsokay.ca/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.102,
+          49.2836
+        ]
+      },
+      "properties": {
+        "id": 29,
+        "name": "Tribuna Latina – Latincouver",
+        "address": "Latin Plaza Hub, Gastown, Vancouver",
+        "category": "community_event",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "Admission by donation, includes one beverage.",
+        "links": "https://www.latincouver.ca/tribunalatina/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1087,
+          49.2834
+        ]
+      },
+      "properties": {
+        "id": 30,
+        "name": "Gastown United",
+        "address": "Gastown, Vancouver",
+        "category": "community_event",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 13 – Jul 7",
+        "notes": "Watch parties across multiple Gastown venues.",
+        "links": "https://gastown.org/gastown-united/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.117,
+          49.2798
+        ]
+      },
+      "properties": {
+        "id": 31,
+        "name": "Vancouver Public Library – Central Branch",
+        "address": "350 W Georgia St, Vancouver",
+        "category": "community_event",
+        "coverage": "select",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Select dates Jun 11–29",
+        "notes": "Drop-in, max 25 people per screening.",
+        "links": "https://www.vpl.ca/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1143,
+          49.3427
+        ]
+      },
+      "properties": {
+        "id": 32,
+        "name": "Capilano Suspension Bridge – Canyon Kick-Off",
+        "address": "3735 Capilano Rd, North Vancouver",
+        "category": "special_event",
+        "coverage": "general",
+        "ticketed": true,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 6 – Jul 19",
+        "notes": "Ticketed park admission; not a dedicated screening venue.",
+        "links": "https://www.capbridge.com/events/canyon-kick-off/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0818,
+          49.3788
+        ]
+      },
+      "properties": {
+        "id": 33,
+        "name": "Grouse Mountain Natural Watch Party",
+        "address": "6400 Nancy Greene Way, North Vancouver",
+        "category": "special_event",
+        "coverage": "single",
+        "ticketed": true,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 27 only",
+        "notes": "Single ticketed match (Panama vs England); gondola access.",
+        "links": "https://naturalwatchparties.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.849,
+          49.1887
+        ]
+      },
+      "properties": {
+        "id": 34,
+        "name": "Surrey Soccer Fan Zone – Civic Plaza",
+        "address": "13450 104 Ave, Surrey",
+        "category": "municipal_fan_zone",
+        "coverage": "select",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Select dates Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.surreysoccerfanzones.ca/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.7391,
+          49.1086
+        ]
+      },
+      "properties": {
+        "id": 35,
+        "name": "Surrey Soccer Fan Zone – Cloverdale Agriplex",
+        "address": "6050A 176 St, Surrey",
+        "category": "municipal_fan_zone",
+        "coverage": "select",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Select dates Jun 11 – Jul 19",
+        "notes": "Indoor venue.",
+        "links": "https://www.surreysoccerfanzones.ca/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.8009,
+          49.0419
+        ]
+      },
+      "properties": {
+        "id": 36,
+        "name": "Surrey Soccer Fan Zone – South Surrey Athletic Park",
+        "address": "14600 20 Ave, Surrey",
+        "category": "municipal_fan_zone",
+        "coverage": "select",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Select dates Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.surreysoccerfanzones.ca/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1373,
+          49.1722
+        ]
+      },
+      "properties": {
+        "id": 37,
+        "name": "Richmond Celebrates Soccer – Richmond Olympic Oval",
+        "address": "6111 River Rd, Richmond",
+        "category": "municipal_fan_zone",
+        "coverage": "select",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 12 kick-off; watch parties through Jul 19",
+        "notes": "Kick-off Jun 12 (Canada vs Bosnia); final viewing at Aberdeen Park Jul 19.",
+        "links": "https://www.richmondcelebratessoccer.ca/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.082,
+          49.0903
+        ]
+      },
+      "properties": {
+        "id": 38,
+        "name": "Delta Fan Zone – Ladner Village (Chisholm Street Wharf)",
+        "address": "Chisholm St Wharf, Ladner, Delta",
+        "category": "municipal_fan_zone",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.delta.ca/community-culture/happening-delta/events-calendar/soccer-fan-zones"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.9117,
+          49.1481
+        ]
+      },
+      "properties": {
+        "id": 39,
+        "name": "Delta Fan Zone – North Delta Recreation Centre",
+        "address": "11415 84 Ave, Delta",
+        "category": "municipal_fan_zone",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://www.delta.ca/community-culture/happening-delta/events-calendar/soccer-fan-zones"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.7932,
+          49.2764
+        ]
+      },
+      "properties": {
+        "id": 40,
+        "name": "Coquitlam – Percy Perry Stadium (Kick-off & Final)",
+        "address": "Percy Perry Stadium, Coquitlam",
+        "category": "municipal_fan_zone",
+        "coverage": "single",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 12 and Jul 19",
+        "notes": "",
+        "links": "https://www.coquitlam.ca/1461/Summer-of-Soccer-in-Coquitlam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.8004,
+          49.2693
+        ]
+      },
+      "properties": {
+        "id": 41,
+        "name": "Coquitlam – Blue Mountain Park",
+        "address": "Blue Mountain Park, Coquitlam",
+        "category": "municipal_fan_zone",
+        "coverage": "single",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 24 only",
+        "notes": "",
+        "links": "https://www.coquitlam.ca/1461/Summer-of-Soccer-in-Coquitlam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.7942,
+          49.2797
+        ]
+      },
+      "properties": {
+        "id": 42,
+        "name": "Coquitlam – Town Centre Park (Canada Day)",
+        "address": "Town Centre Park, Coquitlam",
+        "category": "municipal_fan_zone",
+        "coverage": "single",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jul 1 only",
+        "notes": "",
+        "links": "https://www.coquitlam.ca/1461/Summer-of-Soccer-in-Coquitlam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6551,
+          49.1136
+        ]
+      },
+      "properties": {
+        "id": 43,
+        "name": "Langley Events Centre",
+        "address": "7888 200 St, Langley",
+        "category": "municipal_fan_zone",
+        "coverage": "select",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Select dates Jun 12 – Jul 19",
+        "notes": "",
+        "links": "https://www.langleyeventscentre.com/post/township-of-langley-to-host-free-viewing-opportunities-during-world-cup"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0012,
+          49.2678
+        ]
+      },
+      "properties": {
+        "id": 44,
+        "name": "Earls Brentwood",
+        "address": "#1308 – 4525 Lougheed Hwy, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19 (all matches)",
+        "notes": "",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0029,
+          49.228
+        ]
+      },
+      "properties": {
+        "id": 45,
+        "name": "Earls Station Square",
+        "address": "6070 Silver Dr, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19 (all matches)",
+        "notes": "",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0133,
+          49.2814
+        ]
+      },
+      "properties": {
+        "id": 46,
+        "name": "The Admiral Pub",
+        "address": "4125 Hastings St, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "Opens 9am for early matches.",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0006,
+          49.2684
+        ]
+      },
+      "properties": {
+        "id": 47,
+        "name": "Tap & Barrel Brentwood",
+        "address": "4580 Brentwood Blvd Unit 1211, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0197,
+          49.2654
+        ]
+      },
+      "properties": {
+        "id": 48,
+        "name": "Birdies",
+        "address": "3850 Lougheed Hwy, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0147,
+          49.2812
+        ]
+      },
+      "properties": {
+        "id": 49,
+        "name": "Sfinaki Greek Taverna",
+        "address": "4071 Hastings St, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0069,
+          49.2568
+        ]
+      },
+      "properties": {
+        "id": 50,
+        "name": "Personas Patio + Restaurant + Lounge",
+        "address": "4331 Dominion St, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0001,
+          49.2683
+        ]
+      },
+      "properties": {
+        "id": 51,
+        "name": "La Taqueria Brentwood",
+        "address": "4580 Brentwood Blvd Unit 1210, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "Official Mexico home-country host.",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0125,
+          49.2654
+        ]
+      },
+      "properties": {
+        "id": 52,
+        "name": "Galbi Korean BBQ Gilmore",
+        "address": "150-4112 Lougheed Hwy, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "Official South Korea home-country host.",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.9994,
+          49.2808
+        ]
+      },
+      "properties": {
+        "id": 53,
+        "name": "Suren Persian Restaurant",
+        "address": "4624 Hastings St, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0008,
+          49.2677
+        ]
+      },
+      "properties": {
+        "id": 54,
+        "name": "The Rec Room Brentwood",
+        "address": "1920 Willingdon Ave, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Jun 11 – Jul 19 (all matches)",
+        "notes": "",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0003,
+          49.2681
+        ]
+      },
+      "properties": {
+        "id": 55,
+        "name": "The Amazing Brentwood",
+        "address": "4567 Lougheed Hwy, Burnaby",
+        "category": "special_event",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.9766,
+          49.2806
+        ]
+      },
+      "properties": {
+        "id": 56,
+        "name": "Il Cappello di Dolce Amore",
+        "address": "6011 Hastings St, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 11 – Jul 19",
+        "notes": "",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.9999,
+          49.2685
+        ]
+      },
+      "properties": {
+        "id": 57,
+        "name": "Bow & Stern",
+        "address": "2626-4567 Lougheed Hwy, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "general",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "All ages",
+        "dates": "Jun 12 – Jul 19",
+        "notes": "",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0018,
+          49.2514
+        ]
+      },
+      "properties": {
+        "id": 58,
+        "name": "Habitat Pub",
+        "address": "3700 Willingdon Ave, Burnaby",
+        "category": "bar_brewery",
+        "coverage": "select",
+        "ticketed": false,
+        "vip_option": false,
+        "age": "19+",
+        "dates": "Weekday matches (Mon–Fri), Jun 11 – Jul 19",
+        "notes": "Open weekdays only (Mon–Fri).",
+        "links": "https://burnabyunited26.com/fans/watch-parties-in-burnaby/"
+      }
+    }
+  ]
+}
